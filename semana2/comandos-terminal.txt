@@ -1,0 +1,12 @@
+Pregunta 7 — Registrar los comandos usados:
+los comandos que utilice fueron los siguientes
+git add .
+git checkout -b 
+git push -u origin nicolas_marin 
+pwd 
+ls
+mkdir semana2
+cd semana2
+touch preguntas-semana2.txt
+touch comandos-terminal.txt
+touch reflexion-semana2.txt
